@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Зеленушка РП — Форум</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand" id="brandHome">
+        <div class="logo">З</div>
+        <div>
+          <div class="brand-title">ЗЕЛЕНУШКА РП</div>
+          <div class="status" id="dbStatus">● Подключение...</div>
+        </div>
+      </div>
+      <div class="nav-actions" id="navActions"></div>
+    </div>
+  </header>
+
+  <main>
+    <div id="errorBox" class="error-box" style="display:none;"></div>
+    <div id="localBanner" class="banner-warn" style="display:none;">
+      Локальный режим (localStorage). Данные видны только на этом устройстве.
+    </div>
+    <div id="app"></div>
+  </main>
+
+  <footer>
+    <div>© 2026 Зеленушка РП — Официальный CRMP форум. Все права защищены.</div>
+    <div style="margin-top:4px;">Работает на облачной базе данных Supabase Realtime</div>
+  </footer>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" id="modalBox"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
